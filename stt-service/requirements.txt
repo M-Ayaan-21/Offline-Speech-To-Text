@@ -1,0 +1,5 @@
+flask==3.0.0
+flask-cors==4.0.0
+openai-whisper==20231117
+numba==0.58.1
+numpy==1.24.3
